@@ -1,5 +1,5 @@
 backend engineer. more into dsa and system design than any one language. i like picking up small bugs in big codebases and getting them merged.
-
+# Some good Contris:
 - <img width="20" height="20" src="https://github.com/OWASP.png?size=40" alt="OWASP"> **[OWASP](https://github.com/OWASP)**: MQTT and GraphQL adapters for legacy2mcp, plus Python 3.13 in the CI test matrix ([#457](https://github.com/OWASP/legacy2mcp/pull/457), [#302](https://github.com/OWASP/legacy2mcp/pull/302), [#186](https://github.com/OWASP/legacy2mcp/pull/186))
 - <img width="20" height="20" src="https://github.com/eclipse-ankaios.png?size=40" alt="Eclipse Ankaios"> **[Eclipse Ankaios](https://github.com/eclipse-ankaios)**: clean up log campaigns when a connection closes without Goodbye ([#849](https://github.com/eclipse-ankaios/ankaios/pull/849))
 - <img width="20" height="20" src="https://github.com/argoproj.png?size=40" alt="Argo Project"> **[Argo Project](https://github.com/argoproj)**: only pin Argo image tags in release manifests ([argo-workflows #18073](https://github.com/argoproj/argo-workflows/pull/18073))
